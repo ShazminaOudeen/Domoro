@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme using Material3 -->
+    <style name="Base.Theme.Domoro" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/Primarycolor</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/Secondarycolor</item>
+        <item name="android:statusBarColor">@color/Primarycolor</item>
+        <item name="android:windowBackground">@color/Primarycolor</item>
+        <item name="android:navigationBarColor">@color/Primarycolor</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button.OutlinedButton</item>
+    </style>
+
+    <style name="Theme.Domoro" parent="Base.Theme.Domoro" />
+
+    <style name="Theme.Domoro.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+</resources>

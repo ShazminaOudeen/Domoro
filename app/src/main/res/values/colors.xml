@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="Primarycolor">#101424</color>
+    <color name="Secondarycolor">#566acb</color>
+    <color name="Accentcolor">#b9babf</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent_black_60">#99101424</color>
+    <color name="card_bg">#0E1720</color>
+    <color name="progress_bg">#232B34</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="error_red">#F44336</color>
+    <color name="text_secondary">#90A4AE</color>
+    <color name="surface_color">#16202D</color>
+    <color name="divider_color">#2A3546</color>
+    <color name="secondary_color">#566acb</color>
+
+    <!-- Mood specific colors -->
+    <color name="mood_happy">#FFD93D</color>
+    <color name="mood_excited">#FF6B6B</color>
+    <color name="mood_neutral">#6BCF7F</color>
+    <color name="mood_sad">#4D96FF</color>
+    <color name="mood_angry">#FF9F45</color>
+</resources>

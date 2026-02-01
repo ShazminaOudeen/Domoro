@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/nav_habits"
+        android:icon="@drawable/ic_habits"
+        android:title="@string/habits" />
+
+    <item
+        android:id="@+id/nav_hydration"
+        android:icon="@drawable/ic_hydration"
+        android:title="@string/hydration" />
+
+    <item
+        android:id="@+id/nav_mood"
+        android:icon="@drawable/ic_mood"
+        android:title="@string/mood" />
+
+    <item
+        android:id="@+id/nav_trends"
+        android:icon="@drawable/ic_trends"
+        android:title="@string/trends" />
+
+</menu>
