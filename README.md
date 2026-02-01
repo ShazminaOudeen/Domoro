@@ -1,0 +1,99 @@
+# Domoro – Wellness & Habit Tracking Mobile App
+
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
+[![XML](https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white)]()
+[![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)]()
+
+---
+
+## 📌 Description
+
+**Domoro** is a wellness-focused mobile application designed to help users build positive daily habits, track mental well-being, and maintain healthy hydration routines.
+
+The application provides structured habit tracking, water intake reminders, and mood monitoring features through an intuitive and user-friendly interface.
+
+Domoro promotes self-improvement by enabling users to visualize their progress, maintain consistency, and analyze emotional trends over time.
+
+---
+
+## 🛠 Tech Stack
+
+**Mobile Development**
+- Kotlin
+- XML (UI Design)
+- Android SDK
+
+**Data Storage**
+- SharedPreferences (Local data persistence for habits, hydration logs, and mood entries)
+
+**Tools & Environment**
+- Android Studio
+- Gradle
+
+---
+
+## ✨ Features (Functional Overview)
+
+### 📅 Daily Habit Tracker
+- Add and manage personal daily habits
+- Track completion status for each habit
+- Monitor overall daily habit progress
+- Automatic progress bar reset every day
+- Habit tracking continues until selected end date
+- Edit and delete habits anytime
+- Habit data stored locally using SharedPreferences
+
+---
+
+### 💧 Hydration Reminder
+- Log daily water intake
+- Set customizable reminder intervals
+- Notification alerts to remind users to drink water
+- Track hydration consistency and intake history
+- Hydration data saved locally using SharedPreferences
+
+---
+
+### 😊 Mood Tracker
+- Log daily moods
+- Add personal notes describing feelings
+- Detailed calendar view displaying mood entries
+- View mood history with date and time records
+- Weekly mood trend analysis
+- Graph visualization of emotional patterns
+- Highlights most frequent moods
+- Mood logs stored locally using SharedPreferences
+
+---
+
+## 📊 Progress & Tracking Capabilities
+- Visual progress indicators
+- Habit completion monitoring
+- Hydration tracking insights
+- Mood pattern analytics
+- Weekly graphical reports
+
+---
+
+## 🧩 Application Highlights
+- Clean and intuitive UI design
+- User-focused wellness tracking
+- Notification-based reminder system
+- Efficient local data storage using SharedPreferences
+- Lightweight and performance optimized
+
+---
+
+## 🎓 Project Details
+- Project Type: Mobile Application
+- Platform: Android
+- Development Approach: Native Android Development
+- Architecture Style: Component-Based Modular Design
+
+---
+
+## 👩‍💻 Developer
+**Shazmina Oudeen**
+
+
