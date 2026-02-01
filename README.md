@@ -86,14 +86,14 @@ Domoro promotes self-improvement by enabling users to visualize their progress, 
 ---
 
 ## 🎓 Project Details
-- Project Type: Mobile Application
+- Module: Mobile Application Development (MAD)
+- Academic Year: 2nd Year – 2nd Semester
+- Project Type: Mobile Application (individual project)
 - Platform: Android
 - Development Approach: Native Android Development
 - Architecture Style: Component-Based Modular Design
+- Developer: Shazmina Oudeen
 
----
 
-## 👩‍💻 Developer
-**Shazmina Oudeen**
 
 
