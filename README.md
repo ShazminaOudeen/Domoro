@@ -84,6 +84,67 @@ Domoro promotes self-improvement by enabling users to visualize their progress, 
 - Lightweight and performance optimized
 
 ---
+## 🚀 Installation & Setup Guide
+
+## 📌 Prerequisites
+
+Make sure the following are installed on your system:
+
+- Android Studio (Latest Version Recommended)
+- Android SDK (Installed via Android Studio)
+- Gradle (Automatically managed by Android Studio)
+- An Android Emulator OR Physical Android Device (Android 8.0+ recommended)
+
+---
+
+## 🔽 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/ShazminaOudeen/Domoro.git
+cd Domoro
+```
+
+Or download the ZIP file and extract it.
+
+---
+
+## 📂 2️⃣ Open Project in Android Studio
+
+1. Open **Android Studio**
+2. Click **"Open"**
+3. Select the `domoro` project folder
+4. Wait for Gradle Sync to complete
+
+---
+
+## ⚙️ 3️⃣ Build the Project
+
+After Gradle sync finishes:
+
+- Click **Build > Make Project**
+OR
+- Press `Ctrl + F9`
+
+Make sure there are no build errors.
+
+---
+
+## ▶️ 4️⃣ Run the Application
+
+### Option A – Using Android Emulator
+
+1. Open **Device Manager** in Android Studio
+2. Create or select an existing Virtual Device
+3. Click **Run ▶**
+
+### Option B – Using Physical Device
+
+1. Enable **Developer Options** on your Android phone
+2. Enable **USB Debugging**
+3. Connect device via USB
+4. Click **Run ▶**
+
+---
 
 ## 🎓 Project Details
 - Module: Mobile Application Development (MAD)
